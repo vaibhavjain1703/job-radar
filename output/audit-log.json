@@ -1,19 +1,19 @@
 [
   {
+    "company": "Synpulse",
+    "title": "Senior / Lead Full Stack Engineer (.NET, Python, React, Azure)",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
     "company": "HuntingCube",
     "title": "Fullstack Engineer",
     "pass": false,
     "reason": "startup signal term: \"founding engineer\""
   },
   {
-    "company": "Infosys",
-    "title": "Java Full Stack Developer - Airline Domain",
-    "pass": true,
-    "reason": "known large company"
-  },
-  {
-    "company": "Synpulse",
-    "title": "Senior / Lead Full Stack Engineer (.NET, Python, React, Azure)",
+    "company": "Rapsys Tech Solutions",
+    "title": "FullStack Developer (Node.js / Angular)",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -24,26 +24,14 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "Rapsys Tech Solutions",
-    "title": "FullStack Developer (Node.js / Angular)",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Eurofins",
-    "title": "Dot Net Fullstack Developer (Angular)",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
     "company": "Infosys",
-    "title": "Java Full Stack Developer (Angular)",
+    "title": "Java Full Stack Developer - Airline Domain",
     "pass": true,
     "reason": "known large company"
   },
   {
-    "company": "FM",
-    "title": "Senior Software Engineer - Fullstack [T500-31666]",
+    "company": "Eurofins",
+    "title": "Dot Net Fullstack Developer (Angular)",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -54,26 +42,20 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "Fractal",
-    "title": "Senior Java Fullstack Engineer",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Tap Growth ai",
-    "title": "FullStack Developer (Node.js / Angular)",
-    "pass": false,
-    "reason": "companySizeRaw=1"
-  },
-  {
     "company": "UST",
     "title": "Full Stack Developer(.NET, React, Redux)",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "C5i",
-    "title": "Full Stack Engineer",
+    "company": "FM",
+    "title": "Senior Software Engineer - Fullstack [T500-31666]",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Fractal",
+    "title": "Senior Java Fullstack Engineer",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -84,14 +66,14 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "Career Update",
-    "title": "Full Stack Developer - DOT NET, React",
-    "pass": false,
-    "reason": "companySizeRaw=53"
+    "company": "Concentrix",
+    "title": ".NET Full Stack Developer",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
   },
   {
     "company": "Tap Growth ai",
-    "title": ".NET FullStack Developer(.NET+React.Js)",
+    "title": "FullStack Developer (Node.js / Angular)",
     "pass": false,
     "reason": "companySizeRaw=1"
   },
@@ -102,8 +84,8 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "Concentrix",
-    "title": ".NET Full Stack Developer",
+    "company": "C5i",
+    "title": "Full Stack Engineer",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -114,40 +96,28 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
+    "company": "Tap Growth ai",
+    "title": ".NET FullStack Developer(.NET+React.Js)",
+    "pass": false,
+    "reason": "companySizeRaw=1"
+  },
+  {
     "company": "Rapsys Tech Solutions",
     "title": ".NET FullStack Developer(.NET+React.Js)",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "Fractal Analytics",
-    "title": "Full Stack Developer",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
+    "company": "Sprinto",
+    "title": "Full-Stack Engineer - Remote",
+    "pass": false,
+    "reason": "startup signal term: \"series b\""
   },
   {
-    "company": "Motorola Solutions",
-    "title": "Full Stack Developer (IT)",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Organizein",
-    "title": "Full Stack Developer",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "IT - Full Stack Developer",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Clifyx Technology",
-    "title": "Full Stack Developer",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
+    "company": "Career Update",
+    "title": "Full Stack Developer - DOT NET, React",
+    "pass": false,
+    "reason": "companySizeRaw=53"
   },
   {
     "company": "Clifyx Technology",
@@ -156,8 +126,20 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "Bounteous",
-    "title": "Bounteous - We are Hiring For Full Stack Developer - BI-FHBH",
+    "company": "Clifyx Technology",
+    "title": "Full Stack Developer",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Teknuova",
+    "title": "Full Stack Developer",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Sataware Technologies",
+    "title": "Full Stack Developer - Work From Home",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -174,44 +156,8 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "Sataware Technologies",
-    "title": "Full Stack Developer - Work From Home",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Teknuova",
-    "title": "Full Stack Developer",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "TekWissen",
-    "title": "NodeJS Full stack Developer with Data Analytics",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
     "company": "Amlgo Labs",
     "title": "Full Stack Developer",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Larsen & Toubro (L&T)",
-    "title": "Walk-in || Full stack Developer For Bangalore | WFH only",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Bahwan CyberTek",
-    "title": "Full Stack Developer",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Orient Exchange And Financial Services",
-    "title": "IT Full Stack Developer",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -222,8 +168,38 @@
     "reason": "known large company"
   },
   {
-    "company": "Symphoni Hr",
-    "title": "Full Stack Developers",
+    "company": "Fractal Analytics",
+    "title": "Full Stack Developer",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "eClerx",
+    "title": "Full Stack Developer",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Bounteous",
+    "title": "Bounteous - We are Hiring For Full Stack Developer - BI-FHBH",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Motorola Solutions",
+    "title": "Full Stack Developer (IT)",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Motorola Solutions",
+    "title": "IT - Full Stack Developer",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Orient Exchange And Financial Services",
+    "title": "IT Full Stack Developer",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -234,26 +210,38 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
+    "company": "Organizein",
+    "title": "Full Stack Developer",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Symphoni Hr",
+    "title": "Full Stack Developers",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
     "company": "E Solutions",
     "title": "Full Stack Developer (AI)",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "Autodesk",
-    "title": "Senior Full Stack Engineer (Backend-Focused)",
+    "company": "V4 Info",
+    "title": "Sr Java Full Stack Developer - Bangalore,Hyderabad,Pune",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "Nokia",
-    "title": "R&D Specialist - Full Stack",
+    "company": "HCLTech",
+    "title": "Sr. Java Full Stack Developer",
     "pass": true,
     "reason": "known large company"
   },
   {
-    "company": "Tesco Bengaluru",
-    "title": "Software Development Engineer III",
+    "company": "Autodesk",
+    "title": "Senior Full Stack Engineer (Backend-Focused)",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -264,14 +252,8 @@
     "reason": "startup signal term: \"0 to 1\""
   },
   {
-    "company": "S-Vyasa Deemed to be University | Global City Campus",
-    "title": "Full Stack Developer",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Happiest Minds Technologies",
-    "title": "AGENTIC LEAD - Node.js",
+    "company": "Tesco Technology",
+    "title": "Software Development Engineer III",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -282,8 +264,32 @@
     "reason": "known large company"
   },
   {
+    "company": "S-Vyasa Deemed to be University | Global City Campus",
+    "title": "Full Stack Developer",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Tesco Bengaluru",
+    "title": "Software Development Engineer III",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Happiest Minds Technologies",
+    "title": "AGENTIC LEAD - Node.js",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
     "company": "Fractal",
     "title": "Senior Full Stack Engineer (React + Node)",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Recro",
+    "title": "Full Stack Engineer (React + Node)",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -294,20 +300,8 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "FyerX Global Private Limited",
-    "title": "Senior Full Stack Engineer – Node.js & React (AE Engineer)",
-    "pass": false,
-    "reason": "startup signal term: \"founding engineer\""
-  },
-  {
-    "company": "Okta",
-    "title": "Senior Software Engineer - Full Stack",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Recro",
-    "title": "Full Stack Engineer (React + Node)",
+    "company": "Thomson Reuters",
+    "title": "Senior Software Engineer - NodeJS/GenAI",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -324,6 +318,12 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
+    "company": "FyerX Global Private Limited",
+    "title": "Senior Full Stack Engineer – Node.js & React (AE Engineer)",
+    "pass": false,
+    "reason": "startup signal term: \"founding engineer\""
+  },
+  {
     "company": "Anko GCC",
     "title": "Tech Lead",
     "pass": true,
@@ -332,6 +332,12 @@
   {
     "company": "Tieto",
     "title": "Senior Full Stack Engineer (Node.js, React.js & AWS) - Tieto Tech Consulting (m/f/d)",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Enterprise Bot",
+    "title": "Full Stack Engineer",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -354,16 +360,16 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "Enterprise Bot",
-    "title": "Full Stack Engineer",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
     "company": "Net2Source LLP",
     "title": "Mern Stack Developer",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "HCLTech",
+    "title": "Java Full Stack Developer",
+    "pass": true,
+    "reason": "known large company"
   },
   {
     "company": "PwC India",
@@ -372,22 +378,10 @@
     "reason": "known large company"
   },
   {
-    "company": "Lancesoft",
-    "title": "Walk-in || Mern Stack Developer",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
     "company": "Capco",
     "title": "MERN Stack Developer(React.js & Node.js) with CAPCO-Bangalore",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "HCLTech",
-    "title": "Java full Stack Developer (Java,React.js) IN Person Interview-19th Dec",
-    "pass": true,
-    "reason": "known large company"
   },
   {
     "company": "GLOINNT ",
@@ -396,44 +390,20 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "Cognizant",
-    "title": "Cognizant Hiring- Java full stack developer-Angular-AI",
-    "pass": true,
-    "reason": "known large company"
-  },
-  {
-    "company": "eClerx",
-    "title": "Full Stack Developer",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Larsen & Toubro (L&T)",
-    "title": "Walk-in || Java Angular Full Stack Developer | Bangalore",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "HCLTech",
-    "title": "Sr. Java Full Stack Developer",
-    "pass": true,
-    "reason": "known large company"
-  },
-  {
     "company": "Tata Consultancy Services",
     "title": "Azure Java Full stack developer",
     "pass": true,
     "reason": "known large company"
   },
   {
-    "company": "Capgemini",
-    "title": "Java Full Stack Developer with AWS, Kafka & Angular",
+    "company": "Cognizant",
+    "title": "Cognizant Hiring- Java full stack developer-Angular-AI",
     "pass": true,
     "reason": "known large company"
   },
   {
-    "company": "Capgemini",
-    "title": "Java Full Stack Developer Angular",
+    "company": "HCLTech",
+    "title": "Java full Stack Developer (Java,React.js) IN Person Interview-19th Dec",
     "pass": true,
     "reason": "known large company"
   },
@@ -444,14 +414,32 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "HCLTech",
-    "title": "Java Full Stack Developer",
+    "company": "Capgemini",
+    "title": "Java Full Stack Developer with AWS, Kafka & Angular",
+    "pass": true,
+    "reason": "known large company"
+  },
+  {
+    "company": "Infosys",
+    "title": "Java Full Stack Developer with Kafka",
+    "pass": true,
+    "reason": "known large company"
+  },
+  {
+    "company": "CGI",
+    "title": "Java Full Stack Developer with AWS",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Cognizant",
+    "title": "We're Hiring, Java Full Stack Developers (Angular / React)",
     "pass": true,
     "reason": "known large company"
   },
   {
     "company": "Hexaware Technologies",
-    "title": "Walk-in || Java Full Stack Developer",
+    "title": "Java Full Stack Developer with Angular/React.JS",
     "pass": true,
     "reason": "known large company"
   },
@@ -462,14 +450,14 @@
     "reason": "known large company"
   },
   {
-    "company": "Cognizant",
-    "title": "We're Hiring, Java Full Stack Developers (Angular / React)",
+    "company": "HCLTech",
+    "title": "HCL - Face To Face Interview - Java Full stack Developer",
     "pass": true,
     "reason": "known large company"
   },
   {
     "company": "Qualcomm",
-    "title": "CPU Software Engineer",
+    "title": "Associate Engineer - WLAN Firmware",
     "pass": true,
     "reason": "known large company"
   },
@@ -480,22 +468,10 @@
     "reason": "companySizeRaw=99"
   },
   {
-    "company": "Qualcomm",
-    "title": "Associate Engineer - WLAN Firmware",
-    "pass": true,
-    "reason": "known large company"
-  },
-  {
     "company": "Visa",
     "title": "SW Engineer SW Engineer (1 - 2 years of exp as Full Stack Developers Python / Java,  Angular / React and GenAI)",
     "pass": true,
     "reason": "known large company"
-  },
-  {
-    "company": "Flexiple",
-    "title": "Member of Technical Staff",
-    "pass": false,
-    "reason": "companySizeRaw=99"
   },
   {
     "company": "Accenture in India",
@@ -510,14 +486,20 @@
     "reason": "known large company"
   },
   {
+    "company": "Cisco",
+    "title": "Software Engineer, Delivery Platform",
+    "pass": true,
+    "reason": "known large company"
+  },
+  {
     "company": "Goldman Sachs",
     "title": "The Core Engineering - Associate-Software Engineering",
     "pass": true,
     "reason": "known large company"
   },
   {
-    "company": "Cisco",
-    "title": "Software Engineer, Delivery Platform",
+    "company": "PayPal",
+    "title": "Software Engineer, iOS",
     "pass": true,
     "reason": "known large company"
   },
@@ -528,22 +510,16 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "PayPal",
-    "title": "Software Engineer, iOS",
-    "pass": true,
-    "reason": "known large company"
+    "company": "Flexiple",
+    "title": "Member of Technical Staff",
+    "pass": false,
+    "reason": "companySizeRaw=99"
   },
   {
-    "company": "American Express",
-    "title": "Apprentice",
-    "pass": true,
-    "reason": "known large company"
-  },
-  {
-    "company": "WEX",
-    "title": "Software Development Engineer 1-2",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
+    "company": "Rise Research",
+    "title": "Technology and Automations Associate",
+    "pass": false,
+    "reason": "startup signal term: \"growing startup\""
   },
   {
     "company": "Duck Creek Technologies",
@@ -552,14 +528,14 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "Proofpoint",
-    "title": "Backend Golang Developer",
+    "company": "American Express",
+    "title": "Apprentice",
     "pass": true,
-    "reason": "no exclusion signal found (default include)"
+    "reason": "known large company"
   },
   {
-    "company": "OXOO",
-    "title": "2-MONTH TRAINING → 100% JOB OPPORTUNITY(Website & App Developer)",
+    "company": "Proofpoint",
+    "title": "Backend Golang Developer",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -570,10 +546,16 @@
     "reason": "known large company"
   },
   {
-    "company": "TalentRabbit",
-    "title": "Associate Software Engineer",
-    "pass": false,
-    "reason": "companySizeRaw=37"
+    "company": "OXOO",
+    "title": "2-MONTH TRAINING → 100% JOB OPPORTUNITY(Website & App Developer)",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "WEX",
+    "title": "Software Development Engineer 1-2",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
   },
   {
     "company": "Nokia",
@@ -588,8 +570,44 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
+    "company": "TalentRabbit",
+    "title": "Associate Software Engineer",
+    "pass": false,
+    "reason": "companySizeRaw=37"
+  },
+  {
     "company": "Syntrex Technology",
     "title": "Software Engineer &  Developer Programmer",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Ibrowsejobs Technologies",
+    "title": "Software Engineer",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Bajaj Finance",
+    "title": "Software Engineer",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Capgemini",
+    "title": "Software Engineer",
+    "pass": true,
+    "reason": "known large company"
+  },
+  {
+    "company": "Cisco",
+    "title": "Software Engineer",
+    "pass": true,
+    "reason": "known large company"
+  },
+  {
+    "company": "Creative Hands HR",
+    "title": "Software Engineer, developer / Programmer, 2026 graduate Can apply",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -606,38 +624,20 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "Bajaj Finance",
-    "title": "Software Engineer",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Cisco",
-    "title": "Software Engineer",
-    "pass": true,
-    "reason": "known large company"
-  },
-  {
-    "company": "Creative Hands HR",
-    "title": "Software Engineer, developer / Programmer, 2026 graduate Can apply",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Ibrowsejobs Technologies",
-    "title": "Software Engineer",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
     "company": "Accenture",
     "title": "Custom Software Engineer",
     "pass": true,
     "reason": "known large company"
   },
   {
-    "company": "Capgemini",
-    "title": "Software Engineer",
+    "company": "Siemens Healthineers",
+    "title": "Software Developer - C++,Windows",
+    "pass": true,
+    "reason": "known large company"
+  },
+  {
+    "company": "Deloitte",
+    "title": "Fullstack Java With Angular-Software Engineer II",
     "pass": true,
     "reason": "known large company"
   },
@@ -648,22 +648,16 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "Siemens Healthineers",
-    "title": "Software Developer - C++,Windows",
+    "company": "Amadeus",
+    "title": "SOFTWARE DEVELOPMENT ENGINEER 3",
     "pass": true,
-    "reason": "known large company"
+    "reason": "no exclusion signal found (default include)"
   },
   {
     "company": "Oracle",
     "title": "Senior Platform Software Engineer",
     "pass": true,
     "reason": "known large company"
-  },
-  {
-    "company": "Amadeus",
-    "title": "SOFTWARE DEVELOPMENT ENGINEER 3",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
   },
   {
     "company": "Alegeus",
@@ -678,20 +672,8 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "TalentRabbit",
-    "title": "Python Developer",
-    "pass": false,
-    "reason": "companySizeRaw=37"
-  },
-  {
-    "company": "Honeywell Technologies",
-    "title": "Software Engineer II",
-    "pass": true,
-    "reason": "known large company"
-  },
-  {
-    "company": "Amazon",
-    "title": "Software Development Engineer II, Builder Foundations GRID",
+    "company": "PayPal",
+    "title": "Sr Software Engineer, Python",
     "pass": true,
     "reason": "known large company"
   },
@@ -702,14 +684,14 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "PayPal",
-    "title": "Sr Software Engineer, Python",
+    "company": "Amazon",
+    "title": "Software Development Engineer II, Builder Foundations GRID",
     "pass": true,
     "reason": "known large company"
   },
   {
-    "company": "JumpCloud",
-    "title": "Senior Software Engineer, Authorization - India",
+    "company": "UST",
+    "title": "Java Fullstack Developer",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -720,14 +702,14 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "Northern Trust",
-    "title": "Senior .NET Backend Developer",
+    "company": "Honeywell Technologies",
+    "title": "Software Engineer II",
     "pass": true,
-    "reason": "no exclusion signal found (default include)"
+    "reason": "known large company"
   },
   {
-    "company": "UST",
-    "title": "Java Fullstack Developer",
+    "company": "JumpCloud",
+    "title": "Senior Software Engineer, Authorization - India",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -738,8 +720,14 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
+    "company": "Northern Trust",
+    "title": "Senior .NET Backend Developer",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
     "company": "JPMorganChase",
-    "title": "Software Engineer III - Java Full Stack",
+    "title": "Software Engineer III Java Springboot AWS",
     "pass": true,
     "reason": "known large company"
   },
@@ -751,27 +739,15 @@
   },
   {
     "company": "JPMorganChase",
-    "title": "Software Engineer III Java, Spring, AWS  Microservices",
+    "title": "Software Engineer III - Java Full Stack",
     "pass": true,
     "reason": "known large company"
   },
   {
-    "company": "Accenture",
-    "title": "Software Development Engineer",
-    "pass": true,
-    "reason": "known large company"
-  },
-  {
-    "company": "Teknuova",
+    "company": "Delta Energia",
     "title": "Software Development Engineer",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Genpact",
-    "title": "AI Software Development Engineer",
-    "pass": true,
-    "reason": "known large company"
   },
   {
     "company": "Intel",
@@ -781,6 +757,18 @@
   },
   {
     "company": "Nokia",
+    "title": "Software Development Engineer",
+    "pass": true,
+    "reason": "known large company"
+  },
+  {
+    "company": "Genpact",
+    "title": "AI Software Development Engineer",
+    "pass": true,
+    "reason": "known large company"
+  },
+  {
+    "company": "Accenture",
     "title": "Software Development Engineer",
     "pass": true,
     "reason": "known large company"
@@ -798,38 +786,8 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "AvenuesAI",
-    "title": "Software Development Engineer Intern",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Tesco",
-    "title": "Software Development Engineer III",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Fiserv",
-    "title": "Fiserv || Software Development Engineering",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Swiggy",
-    "title": "Sr. Software Development Engineer in Test",
-    "pass": true,
-    "reason": "known large company"
-  },
-  {
-    "company": "Aerospike",
-    "title": "Software Development Engineer II - Connectors & Data Integration",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "F5",
-    "title": "Software Development Engineer III - QA",
+    "company": "Teknuova",
+    "title": "Software Development Engineer",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -840,16 +798,16 @@
     "reason": "known large company"
   },
   {
-    "company": "JioHotstar",
-    "title": "Sr Staff Software Development Engineer, Fullstack - Cricinfo",
-    "pass": true,
-    "reason": "no exclusion signal found (default include)"
-  },
-  {
-    "company": "Cisco",
-    "title": "Software Development Test Engineer",
+    "company": "Swiggy",
+    "title": "Sr. Software Development Engineer in Test",
     "pass": true,
     "reason": "known large company"
+  },
+  {
+    "company": "Tesco",
+    "title": "Software Development Engineer III",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
   },
   {
     "company": "JioHotstar",
@@ -858,8 +816,38 @@
     "reason": "no exclusion signal found (default include)"
   },
   {
-    "company": "Talentstream",
-    "title": "Software Development Engineer 1",
+    "company": "AvenuesAI",
+    "title": "Software Development Engineer Intern",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Aerospike",
+    "title": "Software Development Engineer II - Connectors & Data Integration",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "Akamai",
+    "title": "Software Development Engineer in Test",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "JioHotstar",
+    "title": "Sr Staff Software Development Engineer, Fullstack - Cricinfo",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "F5",
+    "title": "Sr. Software Development Engineer - QA",
+    "pass": true,
+    "reason": "no exclusion signal found (default include)"
+  },
+  {
+    "company": "F5",
+    "title": "Software Development Engineer III - QA",
     "pass": true,
     "reason": "no exclusion signal found (default include)"
   },
@@ -876,28 +864,10 @@
     "reason": "passed size filter but fitScore=0 < 50"
   },
   {
-    "company": "Infosys",
-    "title": "Java Full Stack Developer (Angular)",
-    "pass": false,
-    "reason": "passed size filter but fitScore=36 < 50"
-  },
-  {
-    "company": "FM",
-    "title": "Senior Software Engineer - Fullstack [T500-31666]",
-    "pass": false,
-    "reason": "passed size filter but fitScore=5 < 50"
-  },
-  {
     "company": "Eurofins",
     "title": ".Net Fullstack Engineer",
     "pass": false,
     "reason": "passed size filter but fitScore=0 < 50"
-  },
-  {
-    "company": "Fractal",
-    "title": "Senior Java Fullstack Engineer",
-    "pass": false,
-    "reason": "passed size filter but fitScore=33 < 50"
   },
   {
     "company": "UST",
@@ -906,10 +876,16 @@
     "reason": "passed size filter but fitScore=0 < 50"
   },
   {
-    "company": "C5i",
-    "title": "Full Stack Engineer",
+    "company": "FM",
+    "title": "Senior Software Engineer - Fullstack [T500-31666]",
     "pass": false,
-    "reason": "passed size filter but fitScore=38 < 50"
+    "reason": "passed size filter but fitScore=5 < 50"
+  },
+  {
+    "company": "Fractal",
+    "title": "Senior Java Fullstack Engineer",
+    "pass": false,
+    "reason": "passed size filter but fitScore=33 < 50"
   },
   {
     "company": "HuntingCube",
@@ -918,16 +894,22 @@
     "reason": "passed size filter but fitScore=14 < 50"
   },
   {
+    "company": "Concentrix",
+    "title": ".NET Full Stack Developer",
+    "pass": false,
+    "reason": "passed size filter but fitScore=0 < 50"
+  },
+  {
     "company": "Legion Technologies",
     "title": "Full Stack Senior Software Engineer",
     "pass": false,
     "reason": "passed size filter but fitScore=14 < 50"
   },
   {
-    "company": "Concentrix",
-    "title": ".NET Full Stack Developer",
+    "company": "C5i",
+    "title": "Full Stack Engineer",
     "pass": false,
-    "reason": "passed size filter but fitScore=0 < 50"
+    "reason": "passed size filter but fitScore=38 < 50"
   },
   {
     "company": "Burns & McDonnell India",
@@ -942,28 +924,10 @@
     "reason": "passed size filter but fitScore=0 < 50"
   },
   {
-    "company": "Fractal Analytics",
-    "title": "Full Stack Developer",
+    "company": "Clifyx Technology",
+    "title": "Full Stack Developer-Full Stack Developer",
     "pass": false,
-    "reason": "passed size filter but fitScore=42 < 50"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Full Stack Developer (IT)",
-    "pass": false,
-    "reason": "passed size filter but fitScore=1 < 50"
-  },
-  {
-    "company": "Organizein",
-    "title": "Full Stack Developer",
-    "pass": false,
-    "reason": "passed size filter but fitScore=30 < 50"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "IT - Full Stack Developer",
-    "pass": false,
-    "reason": "passed size filter but fitScore=1 < 50"
+    "reason": "passed size filter but fitScore=15 < 50"
   },
   {
     "company": "Clifyx Technology",
@@ -972,16 +936,10 @@
     "reason": "passed size filter but fitScore=21 < 50"
   },
   {
-    "company": "Clifyx Technology",
-    "title": "Full Stack Developer-Full Stack Developer",
+    "company": "Teknuova",
+    "title": "Full Stack Developer",
     "pass": false,
-    "reason": "passed size filter but fitScore=15 < 50"
-  },
-  {
-    "company": "Bounteous",
-    "title": "Bounteous - We are Hiring For Full Stack Developer - BI-FHBH",
-    "pass": false,
-    "reason": "passed size filter but fitScore=9 < 50"
+    "reason": "passed size filter but fitScore=0 < 50"
   },
   {
     "company": "ModeFinServer",
@@ -996,22 +954,40 @@
     "reason": "passed size filter but fitScore=41 < 50"
   },
   {
-    "company": "Teknuova",
+    "company": "IBM",
     "title": "Full Stack Developer",
     "pass": false,
-    "reason": "passed size filter but fitScore=0 < 50"
+    "reason": "passed size filter but fitScore=21 < 50"
   },
   {
-    "company": "TekWissen",
-    "title": "NodeJS Full stack Developer with Data Analytics",
+    "company": "Fractal Analytics",
+    "title": "Full Stack Developer",
     "pass": false,
-    "reason": "passed size filter but fitScore=0 < 50"
+    "reason": "passed size filter but fitScore=42 < 50"
   },
   {
-    "company": "Larsen & Toubro (L&T)",
-    "title": "Walk-in || Full stack Developer For Bangalore | WFH only",
+    "company": "eClerx",
+    "title": "Full Stack Developer",
     "pass": false,
-    "reason": "passed size filter but fitScore=5 < 50"
+    "reason": "passed size filter but fitScore=23 < 50"
+  },
+  {
+    "company": "Bounteous",
+    "title": "Bounteous - We are Hiring For Full Stack Developer - BI-FHBH",
+    "pass": false,
+    "reason": "passed size filter but fitScore=9 < 50"
+  },
+  {
+    "company": "Motorola Solutions",
+    "title": "Full Stack Developer (IT)",
+    "pass": false,
+    "reason": "passed size filter but fitScore=1 < 50"
+  },
+  {
+    "company": "Motorola Solutions",
+    "title": "IT - Full Stack Developer",
+    "pass": false,
+    "reason": "passed size filter but fitScore=1 < 50"
   },
   {
     "company": "Orient Exchange And Financial Services",
@@ -1020,14 +996,20 @@
     "reason": "passed size filter but fitScore=24 < 50"
   },
   {
-    "company": "IBM",
-    "title": "Full Stack Developer",
-    "pass": false,
-    "reason": "passed size filter but fitScore=21 < 50"
-  },
-  {
     "company": "Insight Global",
     "title": "Full Stack Developer (GCP Must)",
+    "pass": false,
+    "reason": "passed size filter but fitScore=0 < 50"
+  },
+  {
+    "company": "Organizein",
+    "title": "Full Stack Developer",
+    "pass": false,
+    "reason": "passed size filter but fitScore=30 < 50"
+  },
+  {
+    "company": "V4 Info",
+    "title": "Sr Java Full Stack Developer - Bangalore,Hyderabad,Pune",
     "pass": false,
     "reason": "passed size filter but fitScore=0 < 50"
   },
@@ -1038,7 +1020,7 @@
     "reason": "passed size filter but fitScore=39 < 50"
   },
   {
-    "company": "Tesco Bengaluru",
+    "company": "Tesco Technology",
     "title": "Software Development Engineer III",
     "pass": false,
     "reason": "passed size filter but fitScore=0 < 50"
@@ -1050,16 +1032,16 @@
     "reason": "passed size filter but fitScore=30 < 50"
   },
   {
+    "company": "Tesco Bengaluru",
+    "title": "Software Development Engineer III",
+    "pass": false,
+    "reason": "passed size filter but fitScore=0 < 50"
+  },
+  {
     "company": "Okta",
     "title": "Staff Full-Stack Engineer",
     "pass": false,
     "reason": "passed size filter but fitScore=2 < 50"
-  },
-  {
-    "company": "Okta",
-    "title": "Senior Software Engineer - Full Stack",
-    "pass": false,
-    "reason": "passed size filter but fitScore=40 < 50"
   },
   {
     "company": "Docusign",
@@ -1099,7 +1081,13 @@
   },
   {
     "company": "HCLTech",
-    "title": "Java full Stack Developer (Java,React.js) IN Person Interview-19th Dec",
+    "title": "Java Full Stack Developer",
+    "pass": false,
+    "reason": "passed size filter but fitScore=21 < 50"
+  },
+  {
+    "company": "Tata Consultancy Services",
+    "title": "Azure Java Full stack developer",
     "pass": false,
     "reason": "passed size filter but fitScore=0 < 50"
   },
@@ -1110,26 +1098,8 @@
     "reason": "passed size filter but fitScore=12 < 50"
   },
   {
-    "company": "eClerx",
-    "title": "Full Stack Developer",
-    "pass": false,
-    "reason": "passed size filter but fitScore=23 < 50"
-  },
-  {
-    "company": "Larsen & Toubro (L&T)",
-    "title": "Walk-in || Java Angular Full Stack Developer | Bangalore",
-    "pass": false,
-    "reason": "passed size filter but fitScore=5 < 50"
-  },
-  {
-    "company": "Tata Consultancy Services",
-    "title": "Azure Java Full stack developer",
-    "pass": false,
-    "reason": "passed size filter but fitScore=0 < 50"
-  },
-  {
-    "company": "Capgemini",
-    "title": "Java Full Stack Developer Angular",
+    "company": "HCLTech",
+    "title": "Java full Stack Developer (Java,React.js) IN Person Interview-19th Dec",
     "pass": false,
     "reason": "passed size filter but fitScore=0 < 50"
   },
@@ -1140,22 +1110,16 @@
     "reason": "passed size filter but fitScore=3 < 50"
   },
   {
-    "company": "HCLTech",
-    "title": "Java Full Stack Developer",
-    "pass": false,
-    "reason": "passed size filter but fitScore=21 < 50"
-  },
-  {
-    "company": "Hexaware Technologies",
-    "title": "Walk-in || Java Full Stack Developer",
-    "pass": false,
-    "reason": "passed size filter but fitScore=0 < 50"
-  },
-  {
     "company": "Infosys",
-    "title": "Java Full Stack Developer",
+    "title": "Java Full Stack Developer with Kafka",
     "pass": false,
-    "reason": "passed size filter but fitScore=27 < 50"
+    "reason": "passed size filter but fitScore=48 < 50"
+  },
+  {
+    "company": "CGI",
+    "title": "Java Full Stack Developer with AWS",
+    "pass": false,
+    "reason": "passed size filter but fitScore=11 < 50"
   },
   {
     "company": "Cognizant",
@@ -1164,10 +1128,16 @@
     "reason": "passed size filter but fitScore=0 < 50"
   },
   {
-    "company": "Qualcomm",
-    "title": "CPU Software Engineer",
+    "company": "Hexaware Technologies",
+    "title": "Java Full Stack Developer with Angular/React.JS",
     "pass": false,
-    "reason": "passed size filter but fitScore=10 < 50"
+    "reason": "passed size filter but fitScore=30 < 50"
+  },
+  {
+    "company": "HCLTech",
+    "title": "HCL - Face To Face Interview - Java Full stack Developer",
+    "pass": false,
+    "reason": "passed size filter but fitScore=6 < 50"
   },
   {
     "company": "Qualcomm",
@@ -1188,22 +1158,16 @@
     "reason": "passed size filter but fitScore=31 < 50"
   },
   {
-    "company": "Goldman Sachs",
-    "title": "The Core Engineering - Associate-Software Engineering",
-    "pass": false,
-    "reason": "passed size filter but fitScore=15 < 50"
-  },
-  {
     "company": "Cisco",
     "title": "Software Engineer, Delivery Platform",
     "pass": false,
     "reason": "passed size filter but fitScore=41 < 50"
   },
   {
-    "company": "NetApp",
-    "title": "Software Engineer",
+    "company": "Goldman Sachs",
+    "title": "The Core Engineering - Associate-Software Engineering",
     "pass": false,
-    "reason": "passed size filter but fitScore=22 < 50"
+    "reason": "passed size filter but fitScore=15 < 50"
   },
   {
     "company": "PayPal",
@@ -1212,22 +1176,22 @@
     "reason": "passed size filter but fitScore=22 < 50"
   },
   {
-    "company": "American Express",
-    "title": "Apprentice",
+    "company": "NetApp",
+    "title": "Software Engineer",
     "pass": false,
-    "reason": "passed size filter but fitScore=39 < 50"
-  },
-  {
-    "company": "WEX",
-    "title": "Software Development Engineer 1-2",
-    "pass": false,
-    "reason": "passed size filter but fitScore=27 < 50"
+    "reason": "passed size filter but fitScore=22 < 50"
   },
   {
     "company": "Duck Creek Technologies",
     "title": "Associate Software Engineer",
     "pass": false,
     "reason": "passed size filter but fitScore=26 < 50"
+  },
+  {
+    "company": "American Express",
+    "title": "Apprentice",
+    "pass": false,
+    "reason": "passed size filter but fitScore=39 < 50"
   },
   {
     "company": "Proofpoint",
@@ -1242,22 +1206,28 @@
     "reason": "passed size filter but fitScore=25 < 50"
   },
   {
-    "company": "Cloudphotonix",
-    "title": "Software Developer/Data Engineer",
+    "company": "WEX",
+    "title": "Software Development Engineer 1-2",
     "pass": false,
-    "reason": "passed size filter but fitScore=0 < 50"
+    "reason": "passed size filter but fitScore=27 < 50"
   },
   {
-    "company": "Harman International",
-    "title": "Software Engineer - Automation Testing",
+    "company": "Ibrowsejobs Technologies",
+    "title": "Software Engineer",
     "pass": false,
-    "reason": "passed size filter but fitScore=0 < 50"
+    "reason": "passed size filter but fitScore=30 < 50"
   },
   {
     "company": "Bajaj Finance",
     "title": "Software Engineer",
     "pass": false,
     "reason": "passed size filter but fitScore=24 < 50"
+  },
+  {
+    "company": "Capgemini",
+    "title": "Software Engineer",
+    "pass": false,
+    "reason": "passed size filter but fitScore=15 < 50"
   },
   {
     "company": "Cisco",
@@ -1272,26 +1242,20 @@
     "reason": "passed size filter but fitScore=0 < 50"
   },
   {
-    "company": "Ibrowsejobs Technologies",
-    "title": "Software Engineer",
-    "pass": false,
-    "reason": "passed size filter but fitScore=30 < 50"
-  },
-  {
-    "company": "Accenture",
-    "title": "Custom Software Engineer",
+    "company": "Cloudphotonix",
+    "title": "Software Developer/Data Engineer",
     "pass": false,
     "reason": "passed size filter but fitScore=0 < 50"
   },
   {
-    "company": "Capgemini",
-    "title": "Software Engineer",
+    "company": "Harman International",
+    "title": "Software Engineer - Automation Testing",
     "pass": false,
-    "reason": "passed size filter but fitScore=15 < 50"
+    "reason": "passed size filter but fitScore=0 < 50"
   },
   {
-    "company": "Impact Analytics",
-    "title": "Lead Software Engineer (Backend - Python)",
+    "company": "Accenture",
+    "title": "Custom Software Engineer",
     "pass": false,
     "reason": "passed size filter but fitScore=0 < 50"
   },
@@ -1302,16 +1266,28 @@
     "reason": "passed size filter but fitScore=0 < 50"
   },
   {
-    "company": "Oracle",
-    "title": "Senior Platform Software Engineer",
+    "company": "Deloitte",
+    "title": "Fullstack Java With Angular-Software Engineer II",
     "pass": false,
-    "reason": "passed size filter but fitScore=15 < 50"
+    "reason": "passed size filter but fitScore=22 < 50"
+  },
+  {
+    "company": "Impact Analytics",
+    "title": "Lead Software Engineer (Backend - Python)",
+    "pass": false,
+    "reason": "passed size filter but fitScore=0 < 50"
   },
   {
     "company": "Amadeus",
     "title": "SOFTWARE DEVELOPMENT ENGINEER 3",
     "pass": false,
     "reason": "passed size filter but fitScore=0 < 50"
+  },
+  {
+    "company": "Oracle",
+    "title": "Senior Platform Software Engineer",
+    "pass": false,
+    "reason": "passed size filter but fitScore=15 < 50"
   },
   {
     "company": "Alegeus",
@@ -1326,16 +1302,10 @@
     "reason": "passed size filter but fitScore=15 < 50"
   },
   {
-    "company": "Honeywell Technologies",
-    "title": "Software Engineer II",
+    "company": "PayPal",
+    "title": "Sr Software Engineer, Python",
     "pass": false,
-    "reason": "passed size filter but fitScore=0 < 50"
-  },
-  {
-    "company": "Amazon",
-    "title": "Software Development Engineer II, Builder Foundations GRID",
-    "pass": false,
-    "reason": "passed size filter but fitScore=0 < 50"
+    "reason": "passed size filter but fitScore=17 < 50"
   },
   {
     "company": "Euronext",
@@ -1344,20 +1314,8 @@
     "reason": "passed size filter but fitScore=2 < 50"
   },
   {
-    "company": "PayPal",
-    "title": "Sr Software Engineer, Python",
-    "pass": false,
-    "reason": "passed size filter but fitScore=17 < 50"
-  },
-  {
-    "company": "JumpCloud",
-    "title": "Senior Software Engineer, Authorization - India",
-    "pass": false,
-    "reason": "passed size filter but fitScore=0 < 50"
-  },
-  {
-    "company": "Northern Trust",
-    "title": "Senior .NET Backend Developer",
+    "company": "Amazon",
+    "title": "Software Development Engineer II, Builder Foundations GRID",
     "pass": false,
     "reason": "passed size filter but fitScore=0 < 50"
   },
@@ -1368,16 +1326,34 @@
     "reason": "passed size filter but fitScore=30 < 50"
   },
   {
+    "company": "Honeywell Technologies",
+    "title": "Software Engineer II",
+    "pass": false,
+    "reason": "passed size filter but fitScore=0 < 50"
+  },
+  {
+    "company": "JumpCloud",
+    "title": "Senior Software Engineer, Authorization - India",
+    "pass": false,
+    "reason": "passed size filter but fitScore=0 < 50"
+  },
+  {
     "company": "Euronext",
     "title": "Senior Full Stack Developer",
     "pass": false,
     "reason": "passed size filter but fitScore=24 < 50"
   },
   {
-    "company": "JPMorganChase",
-    "title": "Software Engineer III - Java Full Stack",
+    "company": "Northern Trust",
+    "title": "Senior .NET Backend Developer",
     "pass": false,
-    "reason": "passed size filter but fitScore=36 < 50"
+    "reason": "passed size filter but fitScore=0 < 50"
+  },
+  {
+    "company": "JPMorganChase",
+    "title": "Software Engineer III Java Springboot AWS",
+    "pass": false,
+    "reason": "passed size filter but fitScore=13 < 50"
   },
   {
     "company": "Amazon Web Services (AWS)",
@@ -1387,27 +1363,9 @@
   },
   {
     "company": "JPMorganChase",
-    "title": "Software Engineer III Java, Spring, AWS  Microservices",
+    "title": "Software Engineer III - Java Full Stack",
     "pass": false,
-    "reason": "passed size filter but fitScore=13 < 50"
-  },
-  {
-    "company": "Accenture",
-    "title": "Software Development Engineer",
-    "pass": false,
-    "reason": "passed size filter but fitScore=0 < 50"
-  },
-  {
-    "company": "Teknuova",
-    "title": "Software Development Engineer",
-    "pass": false,
-    "reason": "passed size filter but fitScore=11 < 50"
-  },
-  {
-    "company": "Genpact",
-    "title": "AI Software Development Engineer",
-    "pass": false,
-    "reason": "passed size filter but fitScore=20 < 50"
+    "reason": "passed size filter but fitScore=22 < 50"
   },
   {
     "company": "Intel",
@@ -1417,6 +1375,18 @@
   },
   {
     "company": "Nokia",
+    "title": "Software Development Engineer",
+    "pass": false,
+    "reason": "passed size filter but fitScore=0 < 50"
+  },
+  {
+    "company": "Genpact",
+    "title": "AI Software Development Engineer",
+    "pass": false,
+    "reason": "passed size filter but fitScore=20 < 50"
+  },
+  {
+    "company": "Accenture",
     "title": "Software Development Engineer",
     "pass": false,
     "reason": "passed size filter but fitScore=0 < 50"
@@ -1434,40 +1404,10 @@
     "reason": "passed size filter but fitScore=0 < 50"
   },
   {
-    "company": "AvenuesAI",
-    "title": "Software Development Engineer Intern",
+    "company": "Teknuova",
+    "title": "Software Development Engineer",
     "pass": false,
-    "reason": "passed size filter but fitScore=21 < 50"
-  },
-  {
-    "company": "Tesco",
-    "title": "Software Development Engineer III",
-    "pass": false,
-    "reason": "passed size filter but fitScore=18 < 50"
-  },
-  {
-    "company": "Fiserv",
-    "title": "Fiserv || Software Development Engineering",
-    "pass": false,
-    "reason": "passed size filter but fitScore=21 < 50"
-  },
-  {
-    "company": "Swiggy",
-    "title": "Sr. Software Development Engineer in Test",
-    "pass": false,
-    "reason": "passed size filter but fitScore=5 < 50"
-  },
-  {
-    "company": "Aerospike",
-    "title": "Software Development Engineer II - Connectors & Data Integration",
-    "pass": false,
-    "reason": "passed size filter but fitScore=12 < 50"
-  },
-  {
-    "company": "F5",
-    "title": "Software Development Engineer III - QA",
-    "pass": false,
-    "reason": "passed size filter but fitScore=0 < 50"
+    "reason": "passed size filter but fitScore=11 < 50"
   },
   {
     "company": "Nokia",
@@ -1476,20 +1416,56 @@
     "reason": "passed size filter but fitScore=23 < 50"
   },
   {
-    "company": "JioHotstar",
-    "title": "Sr Staff Software Development Engineer, Fullstack - Cricinfo",
+    "company": "Swiggy",
+    "title": "Sr. Software Development Engineer in Test",
     "pass": false,
-    "reason": "passed size filter but fitScore=0 < 50"
+    "reason": "passed size filter but fitScore=5 < 50"
   },
   {
-    "company": "Cisco",
-    "title": "Software Development Test Engineer",
+    "company": "Tesco",
+    "title": "Software Development Engineer III",
     "pass": false,
     "reason": "passed size filter but fitScore=0 < 50"
   },
   {
     "company": "JioHotstar",
     "title": "Sr Software Development Engineer, Backend",
+    "pass": false,
+    "reason": "passed size filter but fitScore=0 < 50"
+  },
+  {
+    "company": "AvenuesAI",
+    "title": "Software Development Engineer Intern",
+    "pass": false,
+    "reason": "passed size filter but fitScore=21 < 50"
+  },
+  {
+    "company": "Aerospike",
+    "title": "Software Development Engineer II - Connectors & Data Integration",
+    "pass": false,
+    "reason": "passed size filter but fitScore=12 < 50"
+  },
+  {
+    "company": "Akamai",
+    "title": "Software Development Engineer in Test",
+    "pass": false,
+    "reason": "passed size filter but fitScore=39 < 50"
+  },
+  {
+    "company": "JioHotstar",
+    "title": "Sr Staff Software Development Engineer, Fullstack - Cricinfo",
+    "pass": false,
+    "reason": "passed size filter but fitScore=0 < 50"
+  },
+  {
+    "company": "F5",
+    "title": "Sr. Software Development Engineer - QA",
+    "pass": false,
+    "reason": "passed size filter but fitScore=0 < 50"
+  },
+  {
+    "company": "F5",
+    "title": "Software Development Engineer III - QA",
     "pass": false,
     "reason": "passed size filter but fitScore=0 < 50"
   }
